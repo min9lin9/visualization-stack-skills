@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+decks/*/out-png/
+decks/*.pdf
+decks/*.pptx
+*.log
+

@@ -1,0 +1,23 @@
+{
+  "name": "visualization-stack",
+  "version": "0.1.0",
+  "description": "Visualization routing hub for Codex that routes decks through slides-grab and image work through BananaTape.",
+  "license": "MIT",
+  "keywords": [
+    "visualization",
+    "slides",
+    "ppt",
+    "pptx",
+    "image-generation",
+    "image-editing",
+    "slides-grab",
+    "bananatape"
+  ],
+  "skills": [
+    "./skills"
+  ],
+  "interface": {
+    "displayName": "Visualization Stack",
+    "description": "Routes visualization work through slides-grab for decks and BananaTape for image generation/editing."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "visualization-stack-skills",
+  "interface": {
+    "displayName": "Visualization Stack Skills"
+  },
+  "plugins": [
+    {
+      "name": "visualization-stack",
+      "source": {
+        "source": "local",
+        "path": "./plugins/visualization-stack"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design & UI"
+    }
+  ]
+}
