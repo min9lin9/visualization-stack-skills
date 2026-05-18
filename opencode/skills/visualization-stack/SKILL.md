@@ -17,6 +17,8 @@ Use `slides-grab` and `bananatape` as the default visualization stack.
 ## Commands
 
 ```bash
+npm outdated -g slides-grab bananatape --json
+npm install -g slides-grab@latest bananatape@latest
 slides-grab list-styles
 slides-grab list-templates
 slides-grab validate --slides-dir decks/<name>
@@ -33,8 +35,9 @@ bananatape stop project-name
 
 ## Rules
 
+- Before visualization work, check `slides-grab` and `bananatape` for npm
+  updates and install updates when available.
 - Validate slide work before export.
 - Treat PPTX conversion as experimental / unstable.
 - Keep project files editable and local.
 - Do not write secrets to files or modify Codex auth files.
-
